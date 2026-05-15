@@ -1,6 +1,6 @@
-# PRW-DAW's homepage
+# Proyecto Web - Desarrollo de Aplicaciones Web
 
-Bookmark this to keep an eye on our project updates!
+Espacio colaborativo dedicado al desarrollo del Proyecto Web del Ciclo Formativo de Grado Superior en Desarrollo de Aplicaciones Web.
 
 ## [DevHub]
 
